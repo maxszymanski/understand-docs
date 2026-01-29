@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+@theme {
+	--color-background: #eff2f8;
+	--color-dark: #2563eb;
+	--color-dark2: #203e65;
+	--color-grayscale: #e5e7eb;
+	--color-grayscale-200: #3a4860;
+
+	--breakpoint-xs: 350px;
+	--animate-visible: visible 2s ease-out;
+	@keyframes visible {
+		0% {
+			opacity: 0;
+			color: #9599ab;
+		}
+		100% {
+			opacity: 1;
+			color: #fff;
+		}
+	}
+}
