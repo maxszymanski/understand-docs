@@ -1,6 +1,6 @@
 function FileForm() {
 	return (
-		<div className="bg-white rounded-2xl border border-grayscale  shadow-xl shadow-black/10 pt-10 pb-8 px-4 lg:px-8">
+		<div className="bg-white rounded-2xl border border-grayscale   pt-10 pb-8 px-4 lg:px-8">
 			<h2 className="text-center text-2xl lg:text-2xl text-dark2 font-medium mb-8">
 				Prześlij dokument do analizy
 			</h2>
